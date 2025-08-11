@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About - Sathya's Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-papNnq+ueDx+lG86G4JX4QjshPFDBeaW57ErcyMiwJhJf2ENrN1N1TjGnhO2BKMt3bHnIYFFU5vZQ2j6bIRK5g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      background-color: #001f3f;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 40px;
+      background-color: rgba(255, 255, 255, 0.15);
+      filter: brightness(80%);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      top: 0;
+      left: 0;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      z-index: 100;
+      transition: all 0.4s ease;
+    }
+
+    header.scrolled {
+      background-color: #001f3f;
+      filter: brightness(100%);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+      padding: 8px 16px;
+      border-radius: 20px;
+      background-color: rgba(255, 255, 255, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #00c6ff;
+      color: #000;
+      box-shadow: 0 0 8px rgba(0, 198, 255, 0.6);
+    }
+
+    .content {
+      padding-top: 100px;
+      padding: 100px 60px 60px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .content-text {
+      flex: 1;
+      max-width: 600px;
+    }
+
+    .content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #00c6ff;
+    }
+
+    .content p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .content-image {
+      flex: 1;
+      text-align: right;
+    }
+
+    .content-image img {
+      width: 450px;
+      height: 450px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-top: 40px;
+      color: #00e3ff;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background-color: #15134d;
+      border: 2px solid #00e3ff;
+      border-radius: 12px;
+      width: 300px;
+      padding: 20px;
+      box-shadow: 0 0 15px rgba(0, 227, 255, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card-header img {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+    }
+
+    .title {
+      font-weight: bold;
+      font-size: 1.1em;
+      margin: 0;
+    }
+
+    .date {
+      color: #cccccc;
+      font-size: 0.9em;
+      margin-bottom: 10px;
+    }
+
+    .grade {
+      font-weight: bold;
+      color: #ffd700;
+      margin-bottom: 10px;
+    }
+
+    .desc {
+      font-size: 0.9em;
+      color: #e0e0e0;
+    }
+
+    .main-footer {
+      background-color: #02142d;
+      color: white;
+      padding: 12px 40px;
+    }
+
+    .footer-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .footer-line img {
+      width: 20px;
+      height: 20px;
+      margin-left: 10px;
+      transition: transform 0.2s ease;
+    }
+
+    .footer-line img:hover {
+      transform: scale(1.2);
+    }
+
+    .footer-line .center {
+      flex-grow: 1;
+      text-align: center;
+    }
+
+    .footer-line .left {
+      text-align: left;
+    }
+
+    .footer-line .right {
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <header id="navbar">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="content-text">
+      <h1>👋 Know Who I Am</h1>
+      <p>Hi everyone! I’m Sathya Sathwik, from Vidyanagar, India.<br><br>
+      I’m currently in my pre-final year at NBKR Institute of Science and Technology, pursuing a Bachelor of Technology (B.Tech) in Artificial Intelligence and Data Science.<br><br>
+      While I’m deeply passionate about programming and technology. In my free time, I love:<br><br>
+      🎤 Singing<br>
+      🎨 Drawing<br>
+      👨‍🏫 Teaching<br><br>
+      These hobbies not only help me unwind but also strengthen my communication and creative thinking skills.</p>
+    </div>
+    <div class="content-image">
+      <img src="images/about.png" alt="About Image" />
+    </div>
+  </div>
+
+  <h2>Educational <span style="color:white;">Journey</span></h2>
+  <div class="container">
+    <div class="card">
+      <div class="card-header">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3H0v-hyjRpcnVkYvdB2u7Mtqmym_fY9BZcA&s" alt="School" />
+        <p class="title">NBKR Institute of Science and Technology</p>
+      </div>
+      <p class="date">2022 - 2026</p>
+      <p class="grade">8.19 CGPA</p>
+      <p class="desc">B.Tech in Artificial Intelligence and Data Science</p>
+      <p class="date">Focused on Artificial Intelligence and Data Science, developing skills in programming, analytics.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <img src="https://files.yappe.in/place/full/krishna-chaitanya-junior-college-ac-campus-6032156.webp" alt="School" />
+        <p class="title">Krishna Chaitanya Junior College</p>
+      </div>
+      <p class="date">2020 - 2022</p>
+      <p class="grade">93.00%</p>
+      <p class="desc">Intermediate - MPC</p><br>
+      <p class="date">Strengthened foundation in Mathematics, Physics, and Chemistry with a strong academic performance.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <img src="https://content.jdmagicbox.com/v2/comp/nellore/n5/9999px861.x861.150514111712.a4n5/catalogue/balabharathi-high-school-vidyanagar-nellore-schools-zFkU3WVkzn.jpg" alt="School" />
+        <p class="title">BalaBharathi High School</p>
+      </div>
+      <p class="date">2019 - 2020</p>
+      <p class="grade">97.9%</p>
+      <p class="desc">SSC</p><br>
+       <p class="date">Excelled in academics with a well-rounded performance across all subjects.
+</p>
+    </div>
+  </div>
+
+  <h2>Professional <span style="color:#00e3ff">SkillSet</span></h2>
+  <div class="container">
+    <div class="card"><center><img src="https://ih1.redbubble.net/image.468284144.2756/st,small,507x507-pad,600x600,f8f8f8.jpg" width="40" height="40" /></center></div>
+    <div class="card"><center><img src="https://ih1.redbubble.net/image.585539818.4509/st,small,507x507-pad,600x600,f8f8f8.u6.jpg" width="40" /></center></div>
+    <div class="card"><center><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" /></center></div>
+
+    <div class="card"><center><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" /></center></div>
+    <div class="card"><center><img src="https://images.seeklogo.com/logo-png/26/1/excel-logo-png_seeklogo-266583.png" width="40" /></center></div>
+    <div class="card"><center><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGBLLsHmipaVVUVpPCVnhEa4InyJD0uE5ccr0sxt8cQofj8XOAwwlrp3Hhnh76ws-PWYI&usqp=CAU" width="40" height="40" /></center></div>
+
+  </div>
+
+  <h2>Tools <span style="color:#00e3ff">I Use</span></h2>
+  <div class="container">
+    <div class="card"><center><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="40" /></center></div>
+    <div class="card"><center><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" /></center></div>
+    <div class="card"><center><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" /></center></div>
+    <div class="card"><center><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="40" /></center></div>
+
+  </div>
+
+  <footer class="main-footer">
+    <div class="footer-line">
+      <div class="left">Designed and Developed by <span style="color:#00c6ff">Sathya Sathwik</span></div>
+      <div class="center"><b>copyright</b>© 2025 SS</div>
+      <div class="right">
+        <a href="https://www.linkedin.com/in/pushpagiri-sathwik-a4109a270/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" /></a>
+        <a href="https://github.com/Sathwik114" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub" /></a>
+        <a href="https://www.instagram.com/sathwik7649/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" /></a>
+        <a href="https://wa.me/917285972050" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" /></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => {
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+</body>
+</html>

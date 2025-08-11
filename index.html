@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sathya's Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      scroll-behavior: smooth;
+      background-color: #001f3f;
+      overflow-x: hidden;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 40px;
+      background-color: rgba(255, 255, 255, 0.15);
+      filter: brightness(80%);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      top: 0;
+      left: 0;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      z-index: 100;
+      transition: all 0.4s ease;
+    }
+
+    header.scrolled {
+      background-color: #001f3f;
+      filter: brightness(100%);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+      padding: 8px 16px;
+      border: 1px solid transparent;
+      border-radius: 20px;
+      background-color: rgba(255, 255, 255, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #00c6ff;
+      color: #000;
+      border-color: #00c6ff;
+      box-shadow: 0 0 8px rgba(0, 198, 255, 0.6);
+    }
+
+    .home {
+      background-color: #000c3f;
+    }
+
+    .hero-section {
+      background: url('https://image.shutterstock.com/image-vector/man-working-on-laptop-dark-260nw-2257319485.jpg') no-repeat center center/cover;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      position: relative;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+
+    .text-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      padding: 0 60px;
+      text-align: left;
+    }
+
+    .text-content h2 {
+      font-size: 2.5rem;
+      color: #00c6ff;
+      margin-bottom: 10px;
+    }
+
+    .text-content h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+    }
+
+    #typing-role {
+      font-size: 3rem;
+      color: #00c6ff;
+      font-weight: bold;
+      border-right: 3px solid #00c6ff;
+      white-space: nowrap;
+      overflow: hidden;
+      display: inline-block;
+      width: 0;
+      animation: typing 6s steps(30, end) forwards, blink 1s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    @keyframes blink {
+      0%, 100% { border-color: transparent }
+      50% { border-color: #00c6ff }
+    }
+
+    .about-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 0;
+      background-color: #001f3f;
+      padding: 100px 80px;
+    }
+
+    .about-text {
+      flex: 1;
+      max-width: 600px;
+    }
+
+    .about-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .about-text span {
+      color: #00c6ff;
+    }
+
+    .about-text p {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+    }
+
+    .about-img {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-img img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+    }
+
+    .connect-section {
+      background-color: #001f3f;
+      text-align: center;
+      padding: 40px 20px 20px;
+    }
+
+    .footer-icons {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 15px;
+    }
+
+    .footer-icons a img {
+      width: 35px;
+      height: 35px;
+      transition: transform 0.3s;
+    }
+
+    .footer-icons a:hover img {
+      transform: scale(1.2);
+      filter: brightness(1.2);
+    }
+
+    .main-footer {
+      background-color: #02142d;
+      padding: 15px 40px;
+      color: #ccc;
+      font-size: 0.85rem;
+    }
+
+    .footer-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-line .right a img {
+      width: 16px;
+      height: 16px;
+      margin-left: 10px;
+      opacity: 0.6;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .footer-line .right a img:hover {
+      transform: scale(1.2);
+      opacity: 1;
+    }
+
+    @media screen and (max-width: 768px) {
+      header {
+        justify-content: center;
+        padding: 15px 20px;
+      }
+
+      .text-content h1 {
+        font-size: 2.5rem;
+      }
+
+      .text-content h2 {
+        font-size: 1.5rem;
+      }
+
+      #typing-role {
+        font-size: 2rem;
+      }
+
+      .about-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-line {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="navbar">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="hero-section">
+      <div class="overlay"></div>
+      <div class="text-content">
+        <h2>Hi there 👋</h2>
+        <h1>I'm Sathya Sathwik</h1>
+        <div id="typing-role"></div>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <div class="about-text">
+        <h1>LET ME <span>INTRODUCE</span> MYSELF</h1>
+        <p>I'm a Data Analyst and a Python Full-Stack Developer with strong skills in both JavaScript and Python. I truly enjoy building websites—it's where creativity meets logic, and I love every part of the process.</p>
+        <p>Whether it's analyzing data to extract insights or developing full-fledged web applications, I’m passionate about solving problems and creating impactful digital experiences.</p>
+      </div>
+      <div class="about-img">
+        <img src="images/profile.jpg" alt="avatar" />
+      </div>
+    </div>
+
+    <!-- Connect Section -->
+    <div class="connect-section">
+      <h2>Feel free to connect with me</h2>
+      <div class="footer-icons">
+        <a href="https://www.linkedin.com/in/pushpagiri-sathwik-a4109a270/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+        <a href="https://github.com/Sathwik114" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub"></a>
+        <a href="https://www.instagram.com/sathwik7649/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"></a>
+        <a href="https://wa.me/917285972050" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp"></a>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="footer-line">
+        <div class="left">Designed and Developed by <span style="color:#00c6ff">Sathya Sathwik</span></div>
+        <div class="center"><b>copyright</b>© 2025 SS</div>
+        <div class="right">
+          <a href="https://www.linkedin.com/in/pushpagiri-sathwik-a4109a270/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" /></a>
+          <a href="https://github.com/Sathwik114" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub" /></a>
+          <a href="https://www.instagram.com/sathwik7649/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" /></a>
+          <a href="https://wa.me/917285972050" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" /></a>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <script>
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => {
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+
+    const roles = [
+      "Full Stack Developer",
+      "Data Analyst",
+      "Frontend Developer",
+      "Backend Developer"
+    ];
+
+    const roleElement = document.getElementById("typing-role");
+    let roleIndex = 0;
+
+    function showRole() {
+      roleElement.style.animation = "none";
+      roleElement.offsetHeight;
+      roleElement.textContent = roles[roleIndex];
+      roleElement.style.width = "0";
+      roleElement.style.animation = "typing 6s steps(30, end) forwards, blink 1s step-end infinite";
+
+      roleIndex = (roleIndex + 1) % roles.length;
+      setTimeout(showRole, 6000);
+    }
+
+    showRole();
+  </script>
+</body>
+</html>
